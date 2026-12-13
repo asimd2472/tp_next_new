@@ -1,8 +1,9 @@
 .site-footer {
   position: relative;
-  background:
+  /* background:
     linear-gradient(90deg, rgba(14, 95, 170, 0.96) 0%, rgba(14, 129, 177, 0.94) 28%, rgba(123, 178, 62, 0.92) 100%),
-    url("/images/footer-bg.webp") center center / cover no-repeat;
+    url("/images/footer-bg.webp") center center / cover no-repeat; */
+    background: linear-gradient(139deg, #181F2C 0%, #181F2C 50%, #7c8392 100%);
   color: #fff;
   overflow: hidden;
 }

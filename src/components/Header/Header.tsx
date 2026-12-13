@@ -192,7 +192,7 @@ export default function Header() {
       >
         <div className="main-header__inner">
           <Link href="/" aria-label="Tata Pravesh home" className="tata-steel-logo">
-            <Image src="/images/tatasteel-logo.png" alt="Tata Steel" width={108} height={32} priority />
+            <Image src="/images/tata_steel_logo.png" alt="Tata Steel" width={108} height={32} priority />
           </Link>
           <nav aria-label="Primary navigation" className="desktop-navigation">
             {menuCategories.map((category) =>
@@ -224,7 +224,7 @@ export default function Header() {
             )}
           </nav>
           <Link href="#home" aria-label="Tata Pravesh" className="tata-pravesh-logo">
-            <Image src="/images/Tata-Pravesh-logo.png" alt="Tata Pravesh" fill priority sizes="166px" />
+            <Image src="/images/tata_pravesh_logo.png" alt="Tata Pravesh" fill priority sizes="166px" />
           </Link>
           <div className="header-actions">
             <div

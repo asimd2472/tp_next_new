@@ -10,7 +10,7 @@
 .hero-banner__description { max-width: 355px; margin: 16px 0 0; color: rgba(255, 255, 255, .85); font-size: 14px; line-height: 1.7; }
 .hero-banner__cta { display: inline-flex; margin-top: 28px; padding: 12px 20px; border: 1px solid rgba(255, 255, 255, .7); border-radius: 999px; color: #fff; font-size: 12px; font-weight: 700; text-decoration: none; }
 .hero-banner__cta span { margin-left: 8px; }
-.hero-banner__cta:hover { border-color: var(--secondary); background: var(--secondary); color: #17345f; }
+.hero-banner__cta:hover { border-color: var(--secondary); background: var(--secondary); color: var(--background); }
 .hero-banner__previous { position: absolute; top: 50%; left: 12px; width: 40px; height: 40px; border: 0; background: transparent; color: #fff; font-size: 32px; font-weight: 300; cursor: pointer; }
 .hero-banner__previous:hover, .hero-banner__next:hover { color: var(--secondary); }
 .hero-banner__controls { position: absolute; right: 32px; bottom: 20px; display: flex; align-items: center; gap: 6px; }
