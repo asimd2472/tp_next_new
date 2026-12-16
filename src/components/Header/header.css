@@ -515,6 +515,7 @@
 .site-header--scrolled .tata-steel-logo,
 .site-header--scrolled .tata-pravesh-logo {
   background-color: #181F2C;
+  padding: 6px;
 }
 
 .menu-icon {
@@ -551,7 +552,7 @@
   display: none;
   width: clamp(170px, 20vw, 270px);
   /* height: 64px; */
-  height: 85px !important;
+  height: 76px !important;
   overflow: visible;
   box-shadow: none;
   filter: none;
@@ -784,7 +785,7 @@
 
 @media (min-width: 1024px) {
   .main-header__inner { padding: 0 48px; }
-  .tata-pravesh-logo { width: clamp(220px, 24vw, 270px); }
+  .tata-pravesh-logo { width: clamp(220px, 18vw, 249px); }
   .header-actions { margin-right: 210px; }
 }
 
