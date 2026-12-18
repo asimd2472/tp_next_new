@@ -1,6 +1,12 @@
 .features {
   padding: 40px 0 60px;
-  background: #fff0dc;
+  /* background: #fff0dc; */
+  background: linear-gradient(
+    180deg,
+    #F8F0E3 0%,
+    #F0E4D1 50%,
+    #E3D0B5 100%
+  );
   color: #20384b;
 }
 
