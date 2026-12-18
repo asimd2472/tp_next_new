@@ -11,21 +11,21 @@
 }
 
 .site-header--inner-page .main-header {
-  border-color: #e2e8f0;
-  background: #fff;
-  color: #17345f;
+  border-color: #181F2C;
+  background: #181F2C;
+  color: #fff;
 }
 
-.site-header--inner-page .header-icon-button {
+/* .site-header--inner-page .header-icon-button {
   color: #17345f;
   background: rgba(23, 52, 95, 0.05);
   border-color: rgba(23, 52, 95, 0.12);
-}
+} */
 
-.site-header--inner-page .menu-button {
+/* .site-header--inner-page .menu-button {
   border-color: #cbd5e1;
   color: #17345f;
-}
+} */
 
 .site-header--scrolled {
   box-shadow: 0 5px 24px rgba(2, 31, 70, .2);
@@ -117,9 +117,10 @@
 }
 
 .site-header--scrolled .main-header {
-  border-color: #e2e8f0;
-  background: #fff;
-  color: #17345f;
+  border-color: #181F2C;
+  /* background: #fff; */
+  background: #181F2C;
+  color: #fff;
 }
 
 .main-header__inner {
@@ -502,21 +503,21 @@
   color: #17345f;
 }
 
-.site-header--scrolled .header-icon-button {
+/* .site-header--scrolled .header-icon-button {
   color: #17345f;
   background: rgba(23, 52, 95, 0.05);
   border-color: rgba(23, 52, 95, 0.12);
-}
+} */
 
 .site-header--scrolled .cart-count {
   border-color: rgba(255, 255, 255, 0.9);
 }
 
-.site-header--scrolled .tata-steel-logo,
+/* .site-header--scrolled .tata-steel-logo,
 .site-header--scrolled .tata-pravesh-logo {
   background-color: #181F2C;
   padding: 6px;
-}
+} */
 
 .menu-icon {
   display: grid;
@@ -749,7 +750,7 @@
   width: 13px;
   height: 13px;
   flex: 0 0 13px;
-  color: #2d68c4;
+  color: var(--semi-secondary, #663B20);
   transition: transform .16s ease;
 }
 
@@ -757,9 +758,9 @@
 .mega-menu__links a:focus-visible,
 .mega-menu__collection-link:hover,
 .mega-menu__collection-link:focus-visible {
-  border-color: #b8ca20;
-  background: #fbfdea;
   color: #17345f;
+  background: #fff8ec;
+  border-color: #dfc6a2;
   outline: none;
   transform: translateY(-1px);
 }
@@ -981,8 +982,8 @@
   }
 
   .site-header--scrolled .main-header {
-    background: #fff;
-    color: #17345f;
+    background: #181F2C;
+    color: #fff;
   }
 
   .site-header--scrolled .mobile-navigation__category-button,
@@ -1000,14 +1001,14 @@
   }
   .site-header--scrolled .menu-button {
     border-color: #cbd5e1;
-    color: #17345f;
+    color: #ffffff;
   }
 
-  .site-header--scrolled .header-icon-button--cart {
+  /* .site-header--scrolled .header-icon-button--cart {
     border-color: rgba(23, 52, 95, 0.12);
     background: rgba(23, 52, 95, 0.05);
     color: #17345f;
-  }
+  } */
 
   .site-header--scrolled .cart-count {
     border-color: transparent;

@@ -398,9 +398,12 @@
 
 .model-listing__primary-btn {
   /* background: linear-gradient(135deg, var(--model-blue), #1d4ea8); */
-  background: linear-gradient(90deg, #236bb3 0%, #79aa32 100%);
+  /* background: linear-gradient(90deg, #236bb3 0%, #79aa32 100%);
   color: var(--model-white);
-  box-shadow: 0 18px 35px rgba(45, 104, 196, 0.22);
+  box-shadow: 0 18px 35px rgba(45, 104, 196, 0.22); */
+  color: var(--model-white);
+  background: #E5A93E;
+  box-shadow: 0 18px 35px #fff7e9;
 }
 
 .model-listing__secondary-btn {
@@ -585,13 +588,13 @@
 }
 
 .model-listing__card-actions button {
-  min-height: 44px;
+  min-height: 41px;
   /* border: 1px solid rgba(255, 255, 255, 0.85); */
   border-radius: 9px;
   /* background: var(--model-blue); */
-  background: linear-gradient(90deg, #236bb3 0%, #79aa32 100%);
+  background: var(--secondary);
   color: var(--model-white);
-  padding: 0 18px;
+  padding: 0 16px;
   font-size: 0.9rem;
   font-weight: 600;
   white-space: nowrap;
