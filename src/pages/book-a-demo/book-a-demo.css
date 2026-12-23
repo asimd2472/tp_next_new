@@ -49,12 +49,13 @@
   order: 2;
   padding: 24px 20px;
   color: #fff;
-  background: var(--book-demo-navy);
+  /* background: var(--book-demo-navy); */
+  background: var(--primary);
 }
 
 .book-demo-page__eyebrow {
   margin: 0 0 8px;
-  color: #9cc4f0;
+  color: var(--secondary);
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.16em;
@@ -98,7 +99,7 @@
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: #2a6ab5;
+  background: var(--secondary);
 }
 
 .book-demo-page__check svg {
@@ -114,7 +115,7 @@
 .book-demo-page__contact {
   margin: 0;
   padding: 12px 14px;
-  border: 1px solid #4a78b5;
+  border: 1px solid var(--secondary);
   border-radius: 12px;
   font-size: 15px;
 }
@@ -353,7 +354,7 @@
   border: 0;
   border-radius: 10px;
   color: #fff;
-  background: var(--book-demo-navy);
+  background: var(--secondary);
   font-size: 17px;
   font-weight: 600;
   text-align: center;
@@ -363,7 +364,7 @@
 
 .book-demo-page__button:hover:not(:disabled) {
   color: #fff;
-  background: var(--book-demo-navy-dark);
+  background: var(--semi-secondary);
 }
 
 .book-demo-page__button:disabled {

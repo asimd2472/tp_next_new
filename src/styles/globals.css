@@ -8,8 +8,9 @@
 :root {
   --background: #ffffff;
   --foreground: #17345f;
-  --primary: #2d68c4;
-  --secondary: #E5A93E;
+  /* --primary: #2d68c4; */
+  --primary: #181f2c;
+  --secondary: #D48E26;
   --semi-secondary: #663B20;
 ;
 }

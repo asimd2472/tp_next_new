@@ -117,9 +117,9 @@
 }
 
 .site-header--scrolled .main-header {
-  border-color: #181F2C;
+  border-color: var(--secondary);
   /* background: #fff; */
-  background: #181F2C;
+  background: var(--secondary);
   color: #fff;
 }
 
@@ -181,7 +181,7 @@
 .desktop-navigation a:hover,
 .desktop-navigation__trigger:hover,
 .desktop-navigation__trigger--active {
-  color: var(--secondary);
+  color: var(--background);
 }
 
 .header-actions {
@@ -982,7 +982,7 @@
   }
 
   .site-header--scrolled .main-header {
-    background: #181F2C;
+    background: var(--secondary);
     color: #fff;
   }
 
